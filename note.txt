@@ -1,0 +1,2 @@
+cd "\project\Windows-Security-Auditor"
+.\Auditor.ps1

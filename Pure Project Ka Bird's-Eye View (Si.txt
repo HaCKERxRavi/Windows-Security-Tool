@@ -1,0 +1,14 @@
+Pure Project Ka Bird's-Eye View (Sirf Yeh Yaad Rakhna Hai)
+
+   ( project type: - Cyber Security & System Administration Tool )
+
+[Start.bat] ---> Automates Admin Permission (UAC Trigger)
+     |
+     v
+[Auditor.ps1] -> Main Brain (Executes 3 Core Security Checks)
+     |
+     +---> 1. Check Token (Is user an Admin?)
+     |
+     +---> 2. Check Registry (Are Office apps hooked?)
+     |
+     +---> 3. Check Defender (Is Antivirus protection active?)
